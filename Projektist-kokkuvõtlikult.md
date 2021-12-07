@@ -1,4 +1,4 @@
-# Tere tulemast rühma Meta grupiprojekti wikisse.
+# Tere tulemast rühma Meta grupiprojekti wikisse!
 
 Meie loodud veebilehe eesmärgiks on toimida väljamõeldud ettevõtte Meta/TeeLeht kodulehena. Kuna ettevõte keskendub veebidisainile, leidsime, et iga alaleht võiks olla eraldi disainiga. Selle abil saaks näidata ettevõtte paindlikkust.
 
